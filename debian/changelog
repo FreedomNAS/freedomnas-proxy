@@ -1,3 +1,11 @@
+freedomnas-module-proxy (1.0.0-1) unstable; urgency=medium
+
+  * First stable release, with FreedomNAS 1.0.0
+  * The module's directory goes with the package
+  * Site name escaped in the removal dialog
+
+ -- FreedomNAS Team <dev@freedomnas.io>  Sat, 26 Dec 2026 23:00:00 +0000
+
 freedomnas-module-proxy (0.1.0-1) unstable; urgency=medium
 
   * Caddy installed and set up from the WebUI, with FreedomNAS's own

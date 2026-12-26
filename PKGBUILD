@@ -1,7 +1,7 @@
 # Maintainer: FreedomNAS Team <dev@freedomnas.io>
 pkgbase=freedomnas-module-proxy
 pkgname=(freedomnas-module-proxy freedomnas-module-proxy-openrc freedomnas-module-proxy-dinit freedomnas-module-proxy-runit)
-pkgver=0.1.0
+pkgver=1.0.0
 pkgrel=1
 pkgdesc="Reverse proxy for FreedomNAS: HTTPS for every web app"
 arch=('any')
