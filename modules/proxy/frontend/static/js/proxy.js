@@ -304,7 +304,7 @@ async function onSiteAction(e) {
   const btn = e.target.closest('[data-remove]');
   if (!btn) return;
   const name = btn.dataset.remove;
-  if (!await confirm('Remove site', `Remove the site ${name}? Its port stops answering.`, 'Remove')) return;
+  if (!await confirm('Remove site', `Remove the site ${esc(name)}? Its port stops answering.`, 'Remove')) return;
   setLoading(btn, true, '…');
   try {
     await apiJSON('DELETE', `/api/proxy/sites/${encodeURIComponent(name)}`);
